@@ -1,6 +1,6 @@
 # Student-Grade-Management-System
 
-## Group Memebers
+## Group Members
 -Dominic Hamby
 
 ## Project Description
